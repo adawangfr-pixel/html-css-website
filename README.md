@@ -4,7 +4,9 @@
 <!-- ========================================= -->
 
 <p align="center">
-  <img src="img/03.jpg" width="100%" alt="What If Arts Become Language">
+  <img src="./img/01.jpg"
+       width="100%"
+       alt="What If Arts Become Language">
 </p>
 
 <h1 align="center">WHAT IF ARTS BECOME LANGUAGE</h1>
