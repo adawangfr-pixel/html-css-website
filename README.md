@@ -168,3 +168,4 @@ All artwork images remain the property of their respective creator. Reproduction
     but what happens when language, art, and technology begin to speak to one another.
   </em>
 </p>
+<p align="center"><sub>ART · LANGUAGE · TECHNOLOGY</sub></p>
