@@ -5,7 +5,7 @@
 
 <div align="center">
   <img
-    src="./img/03.jpg"
+    src="./img/01.jpg"
     alt="What If Arts Become Language"
     width="100%"
     height="220"
