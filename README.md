@@ -3,20 +3,20 @@
 <!-- WHAT IF ARTS BECOME LANGUAGE              -->
 <!-- ========================================= -->
 
-<p align="center">
-  <img src="./img/01.jpg"
-       width="100%"
-       alt="What If Arts Become Language">
-</p>
+<div align="center">
+  <img
+    src="./img/03.jpg"
+    alt="What If Arts Become Language"
+    width="100%"
+    height="220"
+    style="object-fit: cover; object-position: center 45%;"
+  >
+</div>
 
 <h1 align="center">WHAT IF ARTS BECOME LANGUAGE</h1>
 
 <p align="center">
   <em>A visual inquiry into signs, meaning and the limits of expression.</em>
-</p>
-
-<p align="center">
-  PHILOSOPHY · LINGUISTICS · ART · TECHNOLOGY
 </p>
 
 ---
