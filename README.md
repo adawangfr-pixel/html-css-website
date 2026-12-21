@@ -4,11 +4,7 @@
 <!-- ========================================= -->
 
 <p align="center">
-  <img
-    src="./img/readme-cover.webp"
-    width="100%"
-    alt="What If Arts Become Language"
-  >
+  <img src="./img/readme-cover.webp" width="100%" alt="What If Arts Become Language">
 </p>
 
 <h1 align="center">WHAT IF ARTS BECOME LANGUAGE</h1>
@@ -160,13 +156,9 @@ html-css-website/
 
 ## 09 / CREDITS
 
-**CONCEPTUAL DIRECTION · CURATORIAL STRUCTURE · WEBSITE DESIGN · DEVELOPMENT**
+**CONCEPTUAL DIRECTION · CURATORIAL STRUCTURE · WEBSITE DESIGN · DEVELOPMENT** — Ada Wang
 
-Ada Wang
-
-**ARTWORK IMAGES**
-
-© BU Yunjun
+**ARTWORK IMAGES** — © BU Yunjun
 
 All artwork images remain the property of their respective creator. Reproduction, redistribution or reuse requires prior permission.
 
