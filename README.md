@@ -3,15 +3,13 @@
 <!-- WHAT IF ARTS BECOME LANGUAGE              -->
 <!-- ========================================= -->
 
-<div align="center">
+<p align="center">
   <img
-    src="./img/01.jpg"
-    alt="What If Arts Become Language"
+    src="./img/readme-cover.webp"
     width="100%"
-    height="220"
-    style="object-fit: cover; object-position: center 45%;"
+    alt="What If Arts Become Language"
   >
-</div>
+</p>
 
 <h1 align="center">WHAT IF ARTS BECOME LANGUAGE</h1>
 
