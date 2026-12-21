@@ -13,7 +13,7 @@
   <em>A visual inquiry into signs, meaning and the limits of expression.</em>
 </p>
 
----
+<hr style="border: 0; border-top: 1px dashed #55585e; margin: 18px 0;">
 
 ## 01 / THE QUESTION
 
@@ -162,7 +162,7 @@ html-css-website/
 
 All artwork images remain the property of their respective creator. Reproduction, redistribution or reuse requires prior permission.
 
----
+<hr style="border: 0; border-top: 1px dashed #55585e; margin: 18px 0;">
 
 <p align="center">
   <em>
