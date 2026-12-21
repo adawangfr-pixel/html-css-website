@@ -160,15 +160,11 @@ html-css-website/
 
 All artwork images remain the property of their respective creator. Reproduction, redistribution or reuse requires prior permission.
 
-<p align="center">
-  <em>
-    <span style="color: #929292;">
-      Perhaps the most interesting question is not whether art can become a language,
-      but what happens when language, art, and technology begin to speak to one another.
-    </span>
-  </em>
-</p>
+<hr style="border: 0; border-top: 1px dashed #55585e; margin: 18px 0;">
 
 <p align="center">
-  <sub><span style="color: #777777;">ART · LANGUAGE · TECHNOLOGY</span></sub>
+  <em>
+    Perhaps the most interesting question is not whether art can become a language,
+    but what happens when language, art, and technology begin to speak to one another.
+  </em>
 </p>
