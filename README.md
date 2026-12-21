@@ -1,119 +1,83 @@
 
 # WHAT IF ARTS BECOME LANGUAGE
 
-### A Digital Curatorial Project · Responsive Web Design
+A Digital Curatorial Project at the Intersection of Philosophy, Linguistics, Art and Web Development
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" />
-</p>
+[Live Exhibition](https://adawangfr-pixel.github.io/html-css-website/) · [GitHub Repository](https://github.com/adawangfr-pixel/html-css-website)
 
-> What if art could become a language?
+## 01. Philosophical Foundation
 
-This project explores painting as a system of signs and questions the relationship between language, meaning, perception, and silence.
+What if art could function as a language? What makes a visual sign meaningful, and where are the limits of interpretation?
 
-Inspired by Ludwig Wittgenstein's reflections on language and the limits of what can be said, the project presents six paintings through a digital exhibition interface.
+This project takes these questions as its starting point. It explores the relationship between language, meaning, perception and representation through a digital exhibition of six paintings.
 
-[**Explore the Live Exhibition →**](https://adawangfr-pixel.github.io/html-css-website/)
+The conceptual foundation is informed by Ludwig Wittgenstein's philosophical reflections on language, particularly the relationship between meaning, the limits of expression and the conditions under which signs become intelligible.
 
----
+Rather than treating paintings as independent visual objects, the project approaches them as elements within a potential system of communication. Their meanings are not necessarily fixed or universal; they emerge through visual relationships, interpretative contexts and the viewer's engagement.
 
-## 01. Project Overview
+The exhibition is organized around two interconnected themes:
 
-**WHAT IF ARTS BECOME LANGUAGE** is a digital curatorial project that presents artworks through the framework of visual language.
+- **THE INDECIBLE** — The limits of linguistic expression and the possibility of communicating through visual forms, traces, surfaces and silence.
+- **PRIVATE LANGUAGE** — The question of whether signs can carry meaning independently of shared interpretative rules and conventions.
 
-Rather than treating paintings as isolated images, the project explores how visual signs, relationships, and exhibition contexts can generate meaning.
+Together, these themes establish the central question of the project: can visual art communicate beyond the boundaries of conventional language, or does interpretation always depend on a shared system of meaning?
 
-The website combines:
+## 02. Conceptual Framework and Curatorial Logic
 
-- Digital exhibition design
-- Visual storytelling
-- Linguistic and philosophical concepts
-- Responsive front-end development
+The exhibition translates linguistic concepts into a curatorial structure. This approach treats the organization of artworks as a form of visual syntax.
 
-The digital interface is not merely a container for artworks. It is part of the curatorial experience.
-
-## 02. Conceptual Framework
-
-The project is structured around two interconnected themes.
-
-### I. THE INDECIBLE
-
-These works approach the limits of expression.
-
-Through black-and-white ink paintings, traces, surfaces, and disappearing forms, the works attempt to suggest what language cannot clearly articulate.
-
-The image does not simply describe. It indicates.
-
-### II. PRIVATE LANGUAGE
-
-These works question whether meaning can exist without shared criteria.
-
-Familiar visual references become blurred, fragmented, or ambiguous. The viewer encounters an unfamiliar visual language: fragments may be recognized, but the rules for interpreting them remain uncertain.
-
-## 03. Curatorial Logic
-
-The exhibition treats artworks as elements of a visual language.
-
-| Linguistic Concept | Curatorial Equivalent |
+| Linguistic Concept | Curatorial Interpretation |
 |---|---|
-| Sign | Visual element |
-| Vocabulary | Individual artworks |
-| Grammar | Relationships between works |
-| Meaning | Viewer interpretation |
-| Ambiguity | Unstable visual signs |
-| Silence | Limits of representation |
-| Context | Exhibition structure |
+| Sign | Visual element within an artwork |
+| Vocabulary | Individual artworks as units of visual expression |
+| Grammar | Relationships and arrangements between artworks |
+| Meaning | Interpretation generated through visual experience |
+| Ambiguity | Instability of visual signs and interpretations |
+| Silence | Limits of representation and expression |
+| Context | Exhibition structure and viewing conditions |
 
-This conceptual mapping informs both the organization of the exhibition and the design of its digital interface.
+This framework informs the selection, grouping and presentation of the artworks.
 
-The website therefore becomes another layer of communication between artwork and viewer.
+The two exhibition themes provide different approaches to the relationship between visual expression and meaning. THE INDECIBLE focuses on what may resist verbal articulation, while PRIVATE LANGUAGE examines the conditions under which visual signs become interpretable.
 
-## 04. Design & User Experience
+The digital exhibition consequently functions as more than an online gallery. Its structure becomes part of the conceptual experiment: navigation, visual composition and the relationship between artworks contribute to the viewer's interpretative experience.
 
-The interface follows a minimalist black-and-white visual system inspired by the artworks.
+## 03. Technical Implementation
 
-**Visual Direction**
+The website was developed from scratch using native front-end technologies, without relying on a front-end framework.
 
-- Minimalist editorial layout
-- High-contrast monochrome identity
-- Typography as part of the visual language
-- Blurred photographic background
-- Clear visual hierarchy
-- Structured exhibition sections
-
-**User Experience**
-
-- Responsive grid-based artwork presentation
-- Mobile-friendly navigation
-- Clear separation between artwork, descriptions, and curatorial context
-- Consistent navigation across exhibition pages
-
-The design aims to create a quiet viewing environment in which visual content and interpretation remain central.
-
-## 05. Technical Implementation
-
-The website was designed and developed from scratch using native front-end technologies.
-
-| Technology | Implementation |
+| Technology | Technical Role |
 |---|---|
-| HTML5 | Semantic page structure and content organization |
-| CSS3 | Layout, typography, visual identity, and responsive styling |
-| JavaScript | Interactive navigation and interface behavior |
-| GitHub Pages | Website deployment and hosting |
+| HTML5 | Document structure, semantic organization and content presentation |
+| CSS3 | Layout composition, typography, visual styling and responsive adaptation |
+| JavaScript | Interactive interface behavior and navigation |
+| GitHub Pages | Static website deployment and hosting |
 
-**Development Focus**
+The implementation focuses on the relationship between visual presentation and interface structure.
 
-- CSS variables and reusable styling patterns
-- CSS Grid and flexible layouts
-- Responsive design across screen sizes
-- Interactive navigation
-- Image presentation and visual hierarchy
-- Cross-device adaptation
+The main development considerations include:
 
-## 06. Project Structure
+- Semantic HTML organization for exhibition content and navigation.
+- CSS Grid and flexible layouts for artwork presentation.
+- Responsive styling to accommodate different screen sizes.
+- Typography and visual hierarchy to support the curatorial narrative.
+- JavaScript-based interaction for interface behavior.
+- Image presentation and page composition to maintain visual consistency.
+
+The technical design follows the project's conceptual direction. The interface uses a restrained visual language so that navigation and presentation support the artworks rather than compete with them.
+
+## 04. Website Structure and Project Components
+
+The website is organized into several pages, each serving a distinct function within the digital exhibition.
+
+| Component | Description |
+|---|---|
+| Exhibition Landing Page | Introduces the exhibition and establishes its visual identity |
+| Artwork Collection | Presents the selected paintings within the exhibition framework |
+| Curatorial Content | Provides thematic and interpretative context |
+| Contact Page | Provides a communication entry point |
+
+The project repository is organized as follows:
 
 ```text
 html-css-website/
@@ -130,48 +94,46 @@ html-css-website/
 └── README.md
 ```
 
-## 07. Live Exhibition
+The HTML files define the page structure and content, while the shared CSS and JavaScript files support presentation and interface behavior. The image directory contains the visual materials used throughout the exhibition.
 
-The project is available as a deployed website.
+## 05. Deployment and Access
 
-[**Visit the Digital Exhibition →**](https://adawangfr-pixel.github.io/html-css-website/)
+The project is deployed as a static website through GitHub Pages.
 
-The website includes:
+**Live Exhibition:**
 
-- Exhibition landing page
-- Artwork collection
-- Curatorial descriptions
-- Contact page
+https://adawangfr-pixel.github.io/html-css-website/
 
-## 08. Academic Background
+**Source Code:**
 
-The conceptual framework is connected to my academic background in Applied Linguistics, with a focus on Cross-Cultural Studies.
+https://github.com/adawangfr-pixel/html-css-website
 
-My interest lies at the intersection of:
+The deployed website provides access to the exhibition landing page, artwork collection, curatorial content and contact page.
 
-**Language → Signs → Meaning → Art → Digital Communication**
+## 06. Academic Context and Project Significance
 
-This project represents an attempt to translate linguistic and philosophical thinking into a visual and digital experience.
+This project connects my academic background in Applied Linguistics and Cross-Cultural Studies with digital design and front-end development.
 
-It also reflects an interest in combining humanities-based inquiry with practical digital creation.
+It explores how concepts originating in philosophy and linguistics can be translated into visual structures and interactive digital experiences.
 
-## 09. Author
+The work brings together three complementary dimensions:
 
-**Ada Wang**
+- Theoretical inquiry into language, signs and meaning.
+- Curatorial interpretation of visual art as a potential communication system.
+- Technical implementation of a digital environment through web technologies.
 
-Applied Linguistics · Cross-Cultural Studies · MIAGE · Web Development
+The project therefore represents an interdisciplinary exploration of the relationship between humanities-based research and digital creation.
 
-[GitHub Profile](https://github.com/adawangfr-pixel)
+It also reflects an interest in using technology not only as a means of implementation, but as a medium through which conceptual questions can be structured, presented and experienced.
+
+## 07. Credits and Copyright
+
+Conceptual direction, website design and development: Ada Wang.
+
+Artwork images: © BU Yunjun.
+
+All artwork images remain the property of their respective creator. Reproduction, redistribution or reuse requires prior permission.
 
 ---
 
 *What if art does not simply communicate meaning, but makes us question how meaning is communicated?*
-
----
-
-**Credits**
-
-- Website design and development: © Ada Wang
-- Artwork images: © BU Yunjun
-
-Please do not download, reproduce, or reuse the artwork images without prior permission.
