@@ -7,10 +7,12 @@
   <img src="./img/readme-cover.webp" width="100%" alt="What If Arts Become Language">
 </p>
 
-<h1 align="center">WHAT IF ARTS BECOME LANGUAGE</h1>
+<h1 align="center">
+  <span style="color: #b8b8b8;">WHAT IF ARTS BECOME LANGUAGE</span>
+</h1>
 
 <p align="center">
-  <em>A visual inquiry into signs, meaning and the limits of expression.</em>
+  <em><span style="color: #929292;">A visual inquiry into signs, meaning and the limits of expression.</span></em>
 </p>
 
 ## 01 / THE QUESTION
@@ -154,16 +156,21 @@ html-css-website/
 
 ## 09 / CREDITS
 
-**CONCEPTUAL DIRECTION · CURATORIAL STRUCTURE · WEBSITE DESIGN · DEVELOPMENT** — Ada Wang
+**CONCEPTUAL DIRECTION · CURATORIAL STRUCTURE · WEBSITE DESIGN · DEVELOPMENT** — Yanhua Wang
 
-**ARTWORK IMAGES** — © BU Yunjun
+**ARTWORK IMAGES** — Yunjun BU
 
 All artwork images remain the property of their respective creator. Reproduction, redistribution or reuse requires prior permission.
 
 <p align="center">
   <em>
-    Perhaps the most interesting question is not whether art can become a language,
-    but what happens when language, art, and technology begin to speak to one another.
+    <span style="color: #929292;">
+      Perhaps the most interesting question is not whether art can become a language,
+      but what happens when language, art, and technology begin to speak to one another.
+    </span>
   </em>
 </p>
-<p align="center"><sub>ART · LANGUAGE · TECHNOLOGY</sub></p>
+
+<p align="center">
+  <sub><span style="color: #777777;">ART · LANGUAGE · TECHNOLOGY</span></sub>
+</p>
