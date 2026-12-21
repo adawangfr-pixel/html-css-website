@@ -7,12 +7,10 @@
   <img src="./img/readme-cover.webp" width="100%" alt="What If Arts Become Language">
 </p>
 
-<h1 align="center">
-  <span style="color: #b8b8b8;">WHAT IF ARTS BECOME LANGUAGE</span>
-</h1>
+<h3 align="center">WHAT IF ARTS BECOME LANGUAGE</h3>
 
 <p align="center">
-  <em><span style="color: #929292;">A visual inquiry into signs, meaning and the limits of expression.</span></em>
+  <em>A visual inquiry into signs, meaning and the limits of expression.</em>
 </p>
 
 ## 01 / THE QUESTION
