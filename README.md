@@ -4,18 +4,17 @@
 <!-- ========================================= -->
 
 <p align="center">
-  <img src="img/readme-cover.jpg" width="100%" alt="What If Arts Become Language">
+  <img src="img/03.jpg" width="100%" alt="What If Arts Become Language">
 </p>
 
 <h1 align="center">WHAT IF ARTS BECOME LANGUAGE</h1>
-<p align="center"><em>What if art could become a language?</em></p>
+
+<p align="center">
+  <em>A visual inquiry into signs, meaning and the limits of expression.</em>
+</p>
+
 <p align="center">
   PHILOSOPHY · LINGUISTICS · ART · TECHNOLOGY
-</p>
-<p align="center">
-  <a href="https://adawangfr-pixel.github.io/html-css-website/">ENTER THE EXHIBITION ↗</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/adawangfr-pixel/html-css-website">SOURCE CODE</a>
 </p>
 
 ---
